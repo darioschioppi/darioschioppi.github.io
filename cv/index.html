@@ -18,6 +18,7 @@
             --white: #fff;
         }
 
+        html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         body {
@@ -36,6 +37,7 @@
             border-radius: 8px;
             overflow: hidden;
             min-height: 100vh;
+            min-height: 100dvh;
         }
 
         /* ── SIDEBAR ─────────────────────────────── */
@@ -229,6 +231,7 @@
 
         .company-header {
             display: flex;
+            flex-wrap: wrap;
             align-items: baseline;
             gap: 12px;
             margin-bottom: 4px;
@@ -332,6 +335,7 @@
 
         .project-title {
             display: flex;
+            flex-wrap: wrap;
             align-items: baseline;
             gap: 10px;
             margin-bottom: 6px;
@@ -415,6 +419,11 @@
             margin-top: 22px;
         }
 
+        .gantt-scroll {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
         .gantt-image {
             width: 100%;
             max-width: 100%;
@@ -441,6 +450,16 @@
             }
             .sidebar { padding: 30px 20px; }
             .main { padding: 30px 20px; }
+            .sidebar .contact-item,
+            .sidebar .subtitle,
+            .project ul li,
+            .minor-role ul li,
+            .minor-role .desc { font-size: 14px; }
+            .project-title .period,
+            .project-client,
+            .company-meta,
+            .career-step .step-desc { font-size: 12.5px; }
+            .gantt-image { min-width: 720px; max-width: none; }
         }
 
     </style>
@@ -766,7 +785,7 @@
                     </ul>
                 </div>
 
-                <div class="gantt-section">
+                <div class="gantt-section gantt-scroll">
                     <img src="gantt.png?v=9" alt="Timeline delle iniziative HSPI" class="gantt-image">
                 </div>
             </div>
