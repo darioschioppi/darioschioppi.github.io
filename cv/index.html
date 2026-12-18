@@ -444,10 +444,11 @@
         /* ── RESPONSIVE ──────────────────────────── */
         @media (max-width: 800px) {
             .cv-container {
-                grid-template-columns: 1fr;
+                grid-template-columns: minmax(0, 1fr);
                 margin: 0;
                 border-radius: 0;
             }
+            .sidebar, .main { min-width: 0; overflow-wrap: anywhere; }
             .sidebar { padding: 30px 20px; }
             .main { padding: 30px 20px; }
             .sidebar .contact-item,
